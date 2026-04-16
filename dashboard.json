@@ -1,0 +1,41 @@
+{
+  "pantalla": {
+    "ancho": 320,
+    "alto": 480,
+    "fondo": [0, 0, 0]
+  },
+  "colores": {
+    "tiempo_actual": [0, 212, 255],
+    "mejor": [255, 255, 255],
+    "ultimo": [255, 255, 255],
+    "delta_positivo": [226, 75, 74],
+    "delta_negativo": [29, 158, 117],
+    "velocidad": [239, 159, 39],
+    "label": [85, 85, 85],
+    "fondo_caja": [10, 10, 10],
+    "borde_caja": [26, 26, 26],
+    "sector_mejor": [29, 158, 117],
+    "sector_similar": [239, 159, 39],
+    "sector_peor": [226, 75, 74],
+    "sector_vacio": [34, 34, 34]
+  },
+  "fuentes": {
+    "tiempo_actual": 56,
+    "stat": 22,
+    "delta": 28,
+    "velocidad": 36,
+    "label": 11,
+    "lap": 13
+  },
+  "layout": {
+    "margen": 16,
+    "gap": 10
+  },
+  "pista": {
+    "nombre": "Albertella",
+    "finish_lat": -43.29980496599703,
+    "finish_lon": -65.2724555365982,
+    "sectores": 5,
+    "velocidad_max": 120
+  }
+}

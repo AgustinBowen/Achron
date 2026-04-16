@@ -1,0 +1,111 @@
+# Python
+__pycache__/
+*.py[co]
+
+# Environments
+.env/
+.venv/
+venv3/
+venv/bin
+venv/include
+venv/lib
+venv/lib64/__pycache__/
+venv/local
+venv/pyvenv.cfg
+venv/scripts
+
+# Dist
+dist/
+build/
+
+# Packages
+.eggs
+pip-log.txt
+.tox/
+.nox/
+.coverage
+nosetests.xml
+coverage.xml
+htmlcov/
+.profiling
+local_settings.py
+
+# Logs
+*.log
+*.out
+*.pid
+*.seed
+*.state
+*.stdout
+*.stderr
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+
+# OS specific
+*.dll
+*.exe
+*.exp
+*.nupkg
+*.pkg
+*.rpm
+*.msi
+*.msm
+*.zip
+
+# Tests
+.tox/
+nox.py
+.coverage
+nosetests.xml
+coverage.xml
+
+# Docs
+docs/_build/
+docs/html
+
+# IDEs
+*.swp
+*.swo
+*.vs
+*.vscode
+*.vssscc
+*.csv
+*.DS_Store
+*.ipynb_checkpoints
+*.pydev
+
+# Pylint
+.pycache/
+.cache/
+
+# Environments
+.env/
+.venv/
+.venv3/
+.venv/bin
+.venv/include
+.venv/lib
+.venv/lib64/__pycache__/
+.venv/local
+.venv/pyvenv.cfg
+.venv/scripts
+
+# Packages
+.eggs
+pip-log.txt
+.tox/
+.nox/
+.coverage
+nosetests.xml
+coverage.xml
+htmlcov/
+.profiling
+local_settings.py
+
+*.mp4
+*.gpx
+*.MP4
